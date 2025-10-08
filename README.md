@@ -34,7 +34,7 @@ _Software engineer with 5+ years in mobile (fintech, blockchain). Now at Northea
 
 #### 💼 Professional Experience
 
-**Full Stack Developer** (5 months)
+**Full Stack Developer Intern** (5 monthe)
 
 - 🤝 [Impulse: Achieve More Together](https://www.findyourimpulse.com) - Social productivity platform • `Node.js` `React Native`
 
